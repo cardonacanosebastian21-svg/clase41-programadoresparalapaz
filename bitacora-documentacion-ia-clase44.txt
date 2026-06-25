@@ -1,0 +1,41 @@
+BITÁCORA DE DOCUMENTACIÓN E IA - CLASE 44
+
+Nombre: Sebastian Cardona Cano
+Fecha: 25 de junio del 2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué es un procedimiento técnico?
+Respuesta: documento o guía secuencial que describe, paso a paso y con un lenguaje preciso, cómo ejecutar una tarea tecnológica específica para garantizar que siempre se obtenga el mismo resultado
+
+2. ¿Por qué documentar evita depender de una sola persona?
+Respuesta: porque democratiza el conocimiento técnico, transformando el saber individual de un programador en un activo accesible para todo el equipo
+
+3. ¿Qué diferencia hay entre Codespaces, hosting compartido, VPS y nube?
+Respuesta: La diferencia principal radica en el propósito del entorno y el nivel de control y recursos que tienes sobre la infraestructura informática
+
+4. ¿Qué es cPanel?
+Respuesta: es un panel de control visual e intuitivo basado en la web que sirve para administrar servidores de hosting sin necesidad de usar comandos en una terminal
+
+5. ¿Qué archivos no deben subirse al repositorio?
+Respuesta: son aquellos que contienen información confidencial (como el archivo .env, llaves privadas de AWS/Firebase o certificados SSL), las carpetas pesadas de dependencias creadas por terceros que se pueden reinstalar con un comando (como node_modules/ en Node.js o .venv/ en Python), y los archivos temporales del sistema operativo o del editor de código (como .DS_Store, Thumbs.db, .vscode/ o carpetas de compilación tipo dist/ o build/), los cuales deben bloquearse de forma absoluta agregando sus nombres dentro del archivo .gitignore.
+
+6. ¿Qué función cumple .gitignore?
+Respuesta: actuar como un filtro de seguridad y limpieza que le indica a Git qué archivos y carpetas específicos de tu proyecto debe ignorar por completo
+
+7. ¿Qué función cumple .gitkeep?
+Respuesta: forzar a Git a rastrear y guardar una carpeta que de otro modo ignoraría por estar completamente vacía
+
+8. ¿Qué carpeta se preparó para archivos subidos?
+Respuesta: uploads/
+
+9. ¿Por qué los archivos dentro de uploads no deben subirse automáticamente?
+Respuesta: porque saturan el repositorio con contenido multimedia pesado para el cual Git no está diseñado, sufren el riesgo de borrarse permanentemente en plataformas de nube con almacenamiento efímero cada vez que el código se actualiza o reinicia, y provocan graves brechas de privacidad y seguridad al exponer públicamente en GitHub documentos, imágenes o datos personales que los usuarios subieron de forma privada
+
+10. ¿Qué consulta segura hice a IA?
+Respuesta: Ayúdame a mejorar la redacción de este procedimiento técnico para estudiantes principiantes. No incluyas secretos ni credenciales. Mantén los comandos, organiza los pasos y usa lenguaje claro.
+
+11. ¿Qué información evité compartir con IA?
+Respuesta: datos sensibles
+
+12. ¿Qué parte del procedimiento verifiqué manualmente?
+Respuesta: que no subiera los archivos que no necesito en la nube
