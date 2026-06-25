@@ -1,0 +1,51 @@
+BITÁCORA DE CONTINUIDAD Y DIAGNÓSTICO - CLASE 43
+
+Nombre: Sebastian Cardona Cano
+Fecha: 25 de junio del 2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué es continuidad operativa?
+Respuesta:  es la capacidad de una empresa o sistema de software para seguir funcionando y prestando servicio sin interrupciones
+
+2. ¿Qué es PM2?
+Respuesta: es un gestor de procesos para aplicaciones Node.js
+
+3. ¿Qué comando usé para iniciar la aplicación con PM2?
+Respuesta: npx pm2 start server.js --name app-semana9
+
+4. ¿Qué comando usé para listar procesos?
+Respuesta: npx pm2 list
+
+5. ¿Qué comando usé para detener la aplicación?
+Respuesta: npx pm2 stop app-semana9
+
+6. ¿Qué comando usé para reiniciar la aplicación?
+Respuesta: npx pm2 restart app-semana9
+
+7. ¿Qué comando usé para revisar logs?
+Respuesta: npx pm2 logs app-semana9 --lines 20
+
+8. ¿Qué error simulé?
+Respuesta: const REQUIRE_TELEGRAM = process.env.REQUIRE_TELEGRAM === "true";
+
+if (REQUIRE_TELEGRAM && !TELEGRAM_BOT_TOKEN) {
+  console.error("ERROR_OPERATIVO: REQUIRE_TELEGRAM está activo, pero falta TELEGRAM_BOT_TOKEN.");
+  console.error("SUGERENCIA: Revise el archivo .env sin publicar credenciales.");
+  process.exit(1);
+}
+
+9. ¿Qué mensaje apareció en logs?
+Respuesta: ERROR_OPERATIVO: REQUIRE_TELEGRAM está activo, pero falta TELEGRAM_BOT_TOKEN.
+
+
+10. ¿Cuál fue la causa probable del error?
+Respuesta: no hemos configurado el token
+
+11. ¿Cómo corregí el error?
+Respuesta: editar .env
+
+12. ¿Qué rutas verifiqué después de corregir?
+Respuesta: las anteriores
+
+13. ¿Qué debo evitar al tomar capturas de logs?
+Respuesta: equivocarme
