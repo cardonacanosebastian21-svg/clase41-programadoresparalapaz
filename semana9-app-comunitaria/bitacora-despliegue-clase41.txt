@@ -1,0 +1,38 @@
+BITÁCORA DE DESPLIEGUE - CLASE 41
+
+Nombre: Sebastian Cardona Cano
+Fecha: 25 de junio del 2026
+Entorno usado: GitHub Codespaces
+
+1. ¿Qué significa desplegar o levantar una aplicación?
+Respuesta:  poner un sistema de software en funcionamiento para que pueda recibir usuarios o procesar datos
+
+2. ¿Qué diferencia hay entre código escrito y aplicación ejecutándose?
+Respuesta: La diferencia principal es que el código escrito es texto estático (instrucciones pasivas), mientras que la aplicación ejecutándose es un proceso vivo en la memoria de la computadora (acción activa).
+
+3. ¿Qué variable de entorno se usó para definir el puerto?
+Respuesta: PORT
+
+4. ¿Qué puerto se usó?
+Respuesta: 3005
+
+5. ¿Qué rutas fueron verificadas?
+Respuesta: /
+/saludo
+/estado
+/api/info
+
+6. ¿Qué respuesta entregó la ruta /estado?
+Respuesta: {"estado":"activo","servicio":"App Comunitaria Semana 9","entorno":"development","puerto":"3005","fecha":"2026-06-25T16:54:38.345Z"}
+
+7. ¿Qué ocurrió al consultar una ruta inexistente?
+Respuesta: ERROR 404
+
+8. ¿Por qué el archivo .env no debe subirse a GitHub?
+Respuesta: porque contiene las contraseñas, claves secretas y credenciales de acceso de tu aplicación
+
+9. ¿Qué aprendí sobre disponibilidad de una aplicación?
+Respuesta: disponibilidad de una aplicación depende directamente de que su proceso esté activo ("levantado") y configurado correctamente para recibir tráfico externo.
+
+10. ¿Qué debo revisar antes de decir que una aplicación funciona?
+Respuesta: que su proceso esté activo y escuchando el puerto correcto, que se conecte sin errores a la base de datos y APIs externas usando las variables de entorno, que sus rutas críticas respondan con un estado exitoso (200 OK) al simular las acciones del usuario, y que el archivo .env esté oculto en el .gitignore para garantizar que no se filtren credenciales en los registros públicos.
