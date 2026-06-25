@@ -1,0 +1,40 @@
+BITÁCORA DE SEGURIDAD OPERATIVA - CLASE 42
+
+Nombre: Sebastian Cardona Cano
+Fecha: 25 de junio del 2026
+
+1. ¿Qué significa seguridad operativa aplicada?
+Respuesta: es el conjunto de prácticas y configuraciones técnicas que implementas directamente en tu software e infraestructura para garantizar que la aplicación funcione de forma continua, segura y sin interrupciones en el mundo real
+
+2. ¿Qué es el principio de mínimo privilegio?
+Respuesta: es una regla fundamental de seguridad que establece que los usuarios, programas y procesos deben tener únicamente los permisos estrictamente necesarios para realizar su trabajo, ni uno más
+
+3. ¿Qué significa exposición mínima?
+Respuesta: es una estrategia de seguridad que consiste en reducir al nivel más bajo posible la superficie de contacto que tu aplicación tiene con el exterior
+
+4. ¿Para qué sirve .gitignore?
+Respuesta: sirve para indicarle a Git qué archivos o carpetas de tu proyecto debe ignorar por completo y nunca subir a GitHub
+
+5. ¿Por qué .env no debe subirse a GitHub?
+Respuesta: porque contiene las contraseñas, claves secretas y credenciales de acceso privadas de tu aplicación
+
+6. ¿Qué datos podrían ser sensibles en este proyecto?
+Respuesta: Correos electrónicos, nombres completos y contraseñas.
+
+7. ¿Qué archivos no deberían subirse al repositorio?
+Respuesta: .env
+
+8. ¿Qué rutas deberían mantenerse públicas?
+Respuesta: las publicas
+
+9. ¿Qué rutas deberían limitar información?
+Respuesta: todas
+
+10. ¿Qué cambio se hizo en /estado?
+Respuesta: no muestra el puerto
+
+11. ¿Qué muestra /diagnostico y qué no debe mostrar?
+Respuesta: informacion del puerto
+
+12. ¿Qué aprendí sobre proteger credenciales?
+Respuesta: seguridad
